@@ -1,0 +1,19 @@
+{
+  "expo": {
+    "name": "FS Investigaciones",
+    "slug": "fs-investigaciones",
+    "scheme": "fsinvestigaciones",
+    "plugins": [
+      "expo-router"
+    ],
+    "android": {
+      "package": "mx.fer.fsinvestigaciones"
+    },
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "resizeMode": "contain",
+      "backgroundColor": "#070A0D"
+    }
+  }
+}
